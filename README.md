@@ -1,2 +1,2 @@
-# a
+# progetto informatica
 progetto delle vacanze
